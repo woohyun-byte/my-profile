@@ -1,0 +1,326 @@
+﻿<!-- Created: 2026-06-07 16:45:11 -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>노우현 - 프로필</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            font-family: 'Noto Sans KR', 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-white overflow-x-hidden">
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 bg-transparent">
+        <div class="container mx-auto px-6 py-5">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+                    노우현
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="nav-link text-gray-300 hover:text-cyan-400 transition-colors">About</a>
+                    <a href="#skills" class="nav-link text-gray-300 hover:text-cyan-400 transition-colors">Skills</a>
+                    <a href="#projects" class="nav-link text-gray-300 hover:text-cyan-400 transition-colors">Projects</a>
+                    <a href="#contact" class="nav-link text-gray-300 hover:text-cyan-400 transition-colors">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menu-btn" class="md:hidden text-xl text-gray-300 hover:text-cyan-400">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 space-y-3">
+                <a href="#about" class="block text-gray-300 hover:text-cyan-400 transition-colors">About</a>
+                <a href="#skills" class="block text-gray-300 hover:text-cyan-400 transition-colors">Skills</a>
+                <a href="#projects" class="block text-gray-300 hover:text-cyan-400 transition-colors">Projects</a>
+                <a href="#contact" class="block text-gray-300 hover:text-cyan-400 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="hero" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+        <!-- Background Gradient -->
+        <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900"></div>
+
+        <!-- Animated Background Elements -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-cyan-500/20 rounded-full mix-blend-multiply filter blur-3xl animate-blob"></div>
+        <div class="absolute top-40 right-10 w-72 h-72 bg-blue-500/20 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-2000"></div>
+        <div class="absolute bottom-20 left-1/2 w-72 h-72 bg-purple-500/20 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-4000"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 text-center px-6 max-w-4xl">
+            <div class="mb-6 fade-in-up">
+                <h1 class="text-7xl md:text-8xl font-bold mb-4">
+                    <span class="bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent">
+                        노우현
+                    </span>
+                </h1>
+            </div>
+
+            <div class="mb-8 fade-in-up animation-delay-200">
+                <p class="text-3xl md:text-4xl text-cyan-300 font-semibold mb-4">
+                    기업연구소 과제관리/운영 담당자
+                </p>
+                <p class="text-lg md:text-xl text-gray-300 leading-relaxed max-w-2xl mx-auto">
+                    연구소의 사업/임원 KPI 관리와 연구개발 세액공제 등의 업무를 담당하며,<br/>
+                    효율적인 과제 운영을 통해 조직의 성장을 지원합니다.
+                </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in-up animation-delay-400">
+                <a href="#about" class="px-8 py-3 bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-cyan-500/50 transition-all transform hover:scale-105">
+                    포트폴리오 보기
+                </a>
+                <a href="#contact" class="px-8 py-3 border-2 border-cyan-400 text-cyan-400 font-semibold rounded-lg hover:bg-cyan-400/10 transition-all">
+                    연락하기
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 fade-in-up animation-delay-600">
+            <div class="flex flex-col items-center gap-2">
+                <span class="text-gray-400 text-sm">Scroll down</span>
+                <i class="fas fa-chevron-down text-cyan-400 animate-bounce"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="py-20 md:py-32 px-6 bg-slate-700/60">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    About
+                </h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-cyan-400 to-blue-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div class="fade-in">
+                    <p class="text-lg text-gray-300 leading-relaxed mb-6">
+                        기업연구소에서 다양한 프로젝트와 임원진의 KPI 관리를 담당하고 있습니다.
+                    </p>
+                    <p class="text-lg text-gray-300 leading-relaxed">
+                        연구개발 세액공제 등 복잡한 정책을 이해하고 효율적으로 운영하며,
+                        조직의 목표 달성을 위해 체계적인 과제 관리 체계를 구축하고 운영합니다.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-6 fade-in">
+                    <div class="bg-slate-700/50 backdrop-blur p-6 rounded-lg border border-cyan-500/30 hover:border-cyan-500/60 transition-all card-hover">
+                        <i class="fas fa-chart-line text-cyan-400 text-3xl mb-4"></i>
+                        <h3 class="font-semibold text-white mb-2">KPI 관리</h3>
+                        <p class="text-sm text-gray-400">사업/임원 KPI 추적 및 달성도 분석</p>
+                    </div>
+
+                    <div class="bg-slate-700/50 backdrop-blur p-6 rounded-lg border border-cyan-500/30 hover:border-cyan-500/60 transition-all card-hover">
+                        <i class="fas fa-flask text-blue-400 text-3xl mb-4"></i>
+                        <h3 class="font-semibold text-white mb-2">R&D 세액공제</h3>
+                        <p class="text-sm text-gray-400">연구개발비 세액공제 업무</p>
+                    </div>
+
+                    <div class="bg-slate-700/50 backdrop-blur p-6 rounded-lg border border-cyan-500/30 hover:border-cyan-500/60 transition-all card-hover">
+                        <i class="fas fa-tasks text-purple-400 text-3xl mb-4"></i>
+                        <h3 class="font-semibold text-white mb-2">과제 운영</h3>
+                        <p class="text-sm text-gray-400">연구 과제의 체계적 관리</p>
+                    </div>
+
+                    <div class="bg-slate-700/50 backdrop-blur p-6 rounded-lg border border-cyan-500/30 hover:border-cyan-500/60 transition-all card-hover">
+                        <i class="fas fa-cogs text-cyan-300 text-3xl mb-4"></i>
+                        <h3 class="font-semibold text-white mb-2">프로세스 개선</h3>
+                        <p class="text-sm text-gray-400">업무 효율화 및 프로세스 최적화</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS SECTION ========== -->
+    <section id="skills" class="py-20 md:py-32 px-6">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    기술 스택
+                </h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-cyan-400 to-blue-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 fade-in">
+                <!-- HTML -->
+                <div class="group relative bg-slate-800/30 backdrop-blur p-8 rounded-lg border border-slate-700/50 hover:border-cyan-500/50 transition-all">
+                    <div class="flex flex-col items-center text-center">
+                        <i class="fab fa-html5 text-orange-500 text-5xl mb-4 group-hover:scale-110 transition-transform"></i>
+                        <h3 class="text-2xl font-bold text-white mb-2">HTML</h3>
+                        <p class="text-gray-400">의미있는 마크업과 구조화된 레이아웃 작성</p>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-r from-orange-500/10 to-transparent rounded-lg opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                </div>
+
+                <!-- CSS -->
+                <div class="group relative bg-slate-800/30 backdrop-blur p-8 rounded-lg border border-slate-700/50 hover:border-cyan-500/50 transition-all">
+                    <div class="flex flex-col items-center text-center">
+                        <i class="fab fa-css3-alt text-blue-500 text-5xl mb-4 group-hover:scale-110 transition-transform"></i>
+                        <h3 class="text-2xl font-bold text-white mb-2">CSS</h3>
+                        <p class="text-gray-400">모던한 레이아웃과 반응형 디자인 구현</p>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-transparent rounded-lg opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                </div>
+
+                <!-- JavaScript -->
+                <div class="group relative bg-slate-800/30 backdrop-blur p-8 rounded-lg border border-slate-700/50 hover:border-cyan-500/50 transition-all">
+                    <div class="flex flex-col items-center text-center">
+                        <i class="fab fa-js-square text-yellow-500 text-5xl mb-4 group-hover:scale-110 transition-transform"></i>
+                        <h3 class="text-2xl font-bold text-white mb-2">JavaScript</h3>
+                        <p class="text-gray-400">동적 인터랙션과 기능 구현</p>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-r from-yellow-500/10 to-transparent rounded-lg opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS SECTION ========== -->
+    <section id="projects" class="py-20 md:py-32 px-6 bg-slate-800/50">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    포트폴리오
+                </h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-cyan-400 to-blue-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 fade-in">
+                <!-- Project 1 -->
+                <div class="bg-slate-700/50 backdrop-blur rounded-lg overflow-hidden border border-slate-600/50 hover:border-cyan-500/50 transition-all group">
+                    <div class="h-40 bg-gradient-to-br from-cyan-600 to-blue-600 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fas fa-chart-pie text-white text-5xl opacity-50"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">KPI 분석 시스템</h3>
+                        <p class="text-gray-400 text-sm mb-4">
+                            임원진 및 사업부 KPI를 체계적으로 관리하고 분석하는 시스템
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-cyan-500/20 text-cyan-300 text-xs rounded-full">분석</span>
+                            <span class="px-3 py-1 bg-blue-500/20 text-blue-300 text-xs rounded-full">관리</span>
+                        </div>
+                        <button class="w-full py-2 bg-gradient-to-r from-cyan-500 to-blue-600 text-white rounded-lg text-sm font-semibold hover:shadow-lg hover:shadow-cyan-500/50 transition-all">
+                            자세히 보기
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-slate-700/50 backdrop-blur rounded-lg overflow-hidden border border-slate-600/50 hover:border-cyan-500/50 transition-all group">
+                    <div class="h-40 bg-gradient-to-br from-purple-600 to-pink-600 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fas fa-file-contract text-white text-5xl opacity-50"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">R&D 세액공제 관리</h3>
+                        <p class="text-gray-400 text-sm mb-4">
+                            연구개발 세액공제 업무를 자동화하고 관리하는 플랫폼
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-purple-500/20 text-purple-300 text-xs rounded-full">자동화</span>
+                            <span class="px-3 py-1 bg-pink-500/20 text-pink-300 text-xs rounded-full">세무</span>
+                        </div>
+                        <button class="w-full py-2 bg-gradient-to-r from-purple-500 to-pink-600 text-white rounded-lg text-sm font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all">
+                            자세히 보기
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-slate-700/50 backdrop-blur rounded-lg overflow-hidden border border-slate-600/50 hover:border-cyan-500/50 transition-all group">
+                    <div class="h-40 bg-gradient-to-br from-green-600 to-emerald-600 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fas fa-tasks text-white text-5xl opacity-50"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">과제 관리 포탈</h3>
+                        <p class="text-gray-400 text-sm mb-4">
+                            연구 과제의 전 생명주기를 관리하는 통합 포탈 시스템
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-green-500/20 text-green-300 text-xs rounded-full">관리</span>
+                            <span class="px-3 py-1 bg-emerald-500/20 text-emerald-300 text-xs rounded-full">포탈</span>
+                        </div>
+                        <button class="w-full py-2 bg-gradient-to-r from-green-500 to-emerald-600 text-white rounded-lg text-sm font-semibold hover:shadow-lg hover:shadow-green-500/50 transition-all">
+                            자세히 보기
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="py-20 md:py-32 px-6">
+        <div class="container mx-auto max-w-3xl">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    연락하기
+                </h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-cyan-400 to-blue-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="text-center fade-in">
+                <p class="text-lg text-gray-300 mb-12 leading-relaxed">
+                    프로젝트나 협업에 대한 문의사항이 있으신가요?<br/>
+                    언제든지 편하게 연락 주세요.
+                </p>
+
+                <a href="mailto:woohyun.noh@hd.com" class="inline-flex items-center gap-6 px-14 py-6 bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-semibold rounded-lg hover:shadow-xl hover:shadow-cyan-500/50 transition-all transform hover:scale-105">
+                    <i class="fas fa-envelope text-xl"></i>
+                    woohyun.noh@hd.com
+                </a>
+
+                <div class="mt-16 pt-12 border-t border-slate-700/50 fade-in">
+                    <p class="text-gray-400">
+                        또는 다른 연락처를 사용하고 싶으신가요?
+                    </p>
+                    <p class="text-gray-500 text-sm mt-4">
+                        개인 프로젝트나 특정 주제에 대한 논의는 이메일로 문의 주세요.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-slate-900 border-t border-slate-700/50 py-8 px-6">
+        <div class="container mx-auto max-w-5xl text-center text-gray-400">
+            <p>© 2026 노우현. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
